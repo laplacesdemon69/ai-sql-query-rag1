@@ -4,18 +4,6 @@ A demonstration application showcasing Query RAG (Retrieval-Augmented Generation
 
 You can watch the full video here:
 
-[![Learn about Query RAG](https://img.youtube.com/vi/5LIfSpr3GDM/0.jpg)](https://youtu.be/5LIfSpr3GDM)
-> 🎥 How to build advanced RAG systems with AI-generated SQL
-
-## Features
-
-- 📤 CSV file upload with drag-and-drop support
-- 📊 Automatic schema detection and PostgreSQL table creation
-- 🤖 AI-powered natural language to SQL conversion
-- 🔍 Smart query analysis and validation
-- 💡 Intelligent error handling and query regeneration
-- 🎯 Context-aware responses based on available data
-
 ## Architecture
 
 ![AI SQL Query Generator Architecture](./architecture.png)
